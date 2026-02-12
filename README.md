@@ -1,4 +1,4 @@
-# LLM Chat TUI v1.0
+# LLM Chat TUI
 
 A terminal-based chat interface for interacting with Large Language Models via Ollama's API.
 
